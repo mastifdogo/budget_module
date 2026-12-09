@@ -1,0 +1,10 @@
+{
+  "extraKnownMarketplaces": {
+    "mastifdogo-skills": {
+      "source": { "source": "github", "repo": "mastifdogo/claudeskills" }
+    }
+  },
+  "enabledPlugins": {
+    "claudeskills@mastifdogo-skills": true
+  }
+}

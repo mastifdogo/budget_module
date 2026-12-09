@@ -105,7 +105,7 @@ Checks (needs a Ledger checkout and PostgreSQL):
 
 ```sh
 TEST_DATABASE_URL=postgres://postgres:postgres@127.0.0.1:5432/postgres \
-  node <ledger>/.claude/skills/ledger-module/scripts/check-module.ts .
+  node <ledger>/tools/modules/check-module.ts .
 ```
 
 Add `--serve 8098` to keep it running and try it in a browser.
